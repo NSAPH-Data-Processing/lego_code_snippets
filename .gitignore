@@ -1,0 +1,41 @@
+# Python, R and OS files
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+.env
+.DS_Store
+.Rhistory
+.Rproj.user/
+*.Rproj
+
+# Data, results and logs (not distributed; see the READMEs)
+data/
+results/
+results_*/
+logs/
+images/
+images_*/
+AISTATS_rebuttal/*
+
+# Data, figure and document files
+*.pkl
+*.rds
+*.csv
+*.xlsx
+*.accdb
+*.jsonl
+*.tif
+*.png
+*.jpg
+*.pdf
+*.tex
+*.txt
+*.log
+*.shp
+*.shx
+*.dbf
+*.prj
+*.sbn
+*.sbx
+*.xml
